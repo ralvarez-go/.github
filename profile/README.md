@@ -5,7 +5,7 @@ private and archived — the identity stack and its kit family (grpckit,
 pgkit, svckit, protokit and friends), the proto bindings and the robotics
 handlers the services were built on. What is open lives below, served by
 the [go-vanity](https://github.com/ralvarez-infra/go-vanity) worker under
-the `go.ralva.dev` vanity import host (secondary: `go.ralvarez.dev`).
+the `go.ralva.dev` vanity import host.
 
 ## TinyGo and embedded
 
